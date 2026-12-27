@@ -168,5 +168,19 @@
     ],
     "popularity": "Growing",
     "tutorial": "https://distributionkit.com/"
+  },
+  {
+    "name": "CodeTrendy",
+    "description": "Directory to list and discover new startups and dev tools.",
+    "link": "https://codetrendy.com/",
+    "type": "Freemium",
+    "category": "Launch & Community Platforms",
+    "tags": [
+      "launch",
+      "directory",
+      "startups"
+    ],
+    "popularity": "New",
+    "tutorial": "https://codetrendy.com/submit"
   }
 ]
